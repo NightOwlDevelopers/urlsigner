@@ -1,0 +1,22 @@
+[project]
+name = "urlsigner"
+version = "1.3.0"
+description = "HMAC-signed URLs with expiration: sign and verify from the shell"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+urlsigner = "urlsigner.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/NightOwlDevelopers/urlsigner"
+Repository = "https://github.com/NightOwlDevelopers/urlsigner"
+
+[build-system]
+requires = ["setuptools>=61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["py"]
