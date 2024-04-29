@@ -1,0 +1,2 @@
+# Example signed URL shape (secret not included)
+https://cdn.example.com/asset?expires=1716768000&signature=abc123
